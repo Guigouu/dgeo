@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 LABEL org.opencontainers.image.title="dgeo" \
       org.opencontainers.image.description="Acoustic geolocation from aircraft Doppler curves (proof of concept)" \
